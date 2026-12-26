@@ -4,6 +4,8 @@ import { useEffect, useState } from "react";
 import ResearchForm from "./components/ResearchForm";
 import ResearchPlan from "./components/ResearchPlan";
 
+import WebResearch from "./components/WebResearch";
+
 import {
   createResearchPlan,
   getResearchPlans,
@@ -123,6 +125,9 @@ function App() {
 
         {currentPlan && (
           <ResearchPlan plan={currentPlan} />
+        )}
+        {currentPlan && (
+          <WebResearch plan={currentPlan} />
         )}
 
         <section className="history-section">

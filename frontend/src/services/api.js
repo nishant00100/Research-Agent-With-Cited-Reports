@@ -25,3 +25,21 @@ export const getResearchPlanById = async (id) => {
 
   return response.data;
 };
+
+
+
+export const startWebResearch = async (planId) => {
+  const response = await API.post(
+    `/research/${planId}/search`
+  );
+
+  return response.data;
+};
+
+export const getResearchSources = async (planId) => {
+  const response = await API.get(
+    `/research/${planId}/sources`
+  );
+
+  return response.data;
+};
